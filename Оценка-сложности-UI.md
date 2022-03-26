@@ -19,7 +19,7 @@
 -----| -------------|----------------|-------|-------|-------------|----------|-------------------|-------|
 4    | 0            |0               |0      |0      |1            |0         |0                  |5      |
 
-![1](https://drive.google.com/uc?export=view&id=1iSchPJmOt7XVQGM-IsuUaO_lq1akQeli)  
+![1](https://github.com/moevm/adfmp1h22-photo/blob/main/pictures/1.png)  
 
 ### 2. Просмотр фотозаписей выбранного дня
 
@@ -27,7 +27,7 @@
 -----| -------------|----------------|-------|-------|-------------|----------|-------------------|-------|
 2    | 0            |0               |0      |0      |0            |0         |0                  |2      |
 
-![2](https://drive.google.com/uc?export=view&id=1oobJ083IGod2X7SkRej-EUeFb-Qssb-L)  
+![2](https://github.com/moevm/adfmp1h22-photo/blob/main/pictures/2.png)  
 
 ### 3. Удаление фотозаписи из вкладки с фотозаписями
 
@@ -35,7 +35,7 @@
 -----| -------------|----------------|-------|-------|-------------|----------|-------------------|-------|
 2    | 0            |1               |0      |0      |0            |0         |0                  |3      |
 
-![3](https://drive.google.com/uc?export=view&id=1cLwlqviFqKYV6DOM3xKZ7De-2akyLKMI)  
+![3](https://github.com/moevm/adfmp1h22-photo/blob/main/pictures/3.png)  
 
 ### 4. Редактирование описания фотозаписи
 
@@ -43,7 +43,7 @@
 -----| -------------|----------------|-------|-------|-------------|----------|-------------------|-------|
 4    | 0            |0               |0      |0      |1            |0         |0                  |5      |
 
-![4](https://drive.google.com/uc?export=view&id=1hlldHZcleEhOPAq_qNtroBp5E9JL0zHC)  
+![4](https://github.com/moevm/adfmp1h22-photo/blob/main/pictures/4.png)  
 
 ### 5. Удаление фотозаписи из вкладки фотозаписи
 
@@ -51,7 +51,7 @@
 -----| -------------|----------------|-------|-------|-------------|----------|-------------------|-------|
 4    | 0            |0               |0      |0      |0            |0         |0                  |4      |
 
-![5](https://drive.google.com/uc?export=view&id=1OQx2svgVcx4ISL_NyIcF40Bn0PR49SaX)  
+![5](https://github.com/moevm/adfmp1h22-photo/blob/main/pictures/5.png)  
 
 ### 6. Поделиться фотографией
 
@@ -59,7 +59,7 @@
 -----| -------------|----------------|-------|-------|-------------|----------|-------------------|-------|
 4    | 0            |0               |0      |0      |0            |0         |0                  |4      |
 
-![6](https://drive.google.com/uc?export=view&id=1ttCcmAbTH4IxiMrSJ94Ss6OLLfO5dZUn)  
+![6](https://github.com/moevm/adfmp1h22-photo/blob/main/pictures/6.png)  
 
 ### 7. Поиск фотозаписи
 
@@ -67,7 +67,7 @@
 -----| -------------|----------------|-------|-------|-------------|----------|-------------------|-------|
 4    | 0            |0               |0      |0      |1            |0         |0                  |5      |
 
-![7](https://drive.google.com/uc?export=view&id=1SdVOr_JNvEY95RaQwadiMI5l_R5SzqSS)  
+![7](https://github.com/moevm/adfmp1h22-photo/blob/main/pictures/7.png)  
 
 ### 8. Просмотр статистики
 
@@ -75,4 +75,4 @@
 -----| -------------|----------------|-------|-------|-------------|----------|-------------------|-------|
 1    | 0            |0               |0      |0      |0            |0         |0                  |1      |
 
-![8](https://drive.google.com/uc?export=view&id=1iWM8KNsUZifnhwdjqqn5J4IZXNHWQfm6)  
+![8](https://github.com/moevm/adfmp1h22-photo/blob/main/pictures/8.png)  
