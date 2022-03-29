@@ -76,3 +76,11 @@
 1    |0               |0            |1      |
 
 ![8](https://github.com/moevm/adfmp1h22-photo/blob/main/pictures/8.png)  
+
+![1](https://github.com/moevm/adfmp1h22-photo/blob/main/pictures/uprove-1.png) 
+![2](https://github.com/moevm/adfmp1h22-photo/blob/main/pictures/uprove-2.png)
+![1](https://github.com/moevm/adfmp1h22-photo/blob/main/pictures/another-1.png)
+![2](https://github.com/moevm/adfmp1h22-photo/blob/main/pictures/another-2.png)
+![3](https://github.com/moevm/adfmp1h22-photo/blob/main/pictures/another-3.png)
+![4](https://github.com/moevm/adfmp1h22-photo/blob/main/pictures/another-4.png)
+![5](https://github.com/moevm/adfmp1h22-photo/blob/main/pictures/another-5.png)
